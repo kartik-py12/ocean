@@ -1,4 +1,14 @@
+<div align="center">
+
 # 🌊 OceanGuard
+
+**Report ocean hazards, see them on a live map, and alert everyone nearby.**
+
+<img src="docs/images/map.webp" width="860" alt="OceanGuard map with hazard reports, filters and ocean conditions">
+
+<sub>The hazard map: filters, reported hazards and live ocean conditions.</sub>
+
+</div>
 
 ### *Protecting Our Oceans Through Real-Time Hazard Monitoring & Community-Driven Reporting*
 
